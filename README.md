@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Sagar Kumar
 
-<!--
-**sagarkr-dev/sagarkr-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Developer
 
-Here are some ideas to get you started:
+Currently learning:
+- HTML
+- CSS
+- JavaScript
+- DOM
+- Git
+- React (Coming Soon)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Current Goal:
+Build 100+ projects and become a Full Stack Developer.
+
+Projects:
+- Weather App
+- Quiz App
+- Expense Tracker
+- Notes App
+- Calculator
